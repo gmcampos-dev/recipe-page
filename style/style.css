@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3e5d8;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+.recipe-card {
+  width: 700px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.recipe-card h1 {
+  font-family: "Young Serif", serif;
+  font-size: 2.5rem;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: #2f2e2c;
+  font-weight: 500;
+}
+
+.recipe-card p {
+  font-family: "Young Serif", serif;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  color: #757472;
+  font-weight: 400;
+}
+
+.recipe-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.preparation strong {
+  color: #5b514e;
+}
+
+.preparation,
+.recipe-section ul li,
+.recipe-section ol li {
+  font-family: "Outfit", sans-serif;
+  color: #746b6c;
+}
+
+.preparation,
+.recipe-section h2,
+.nutrition h2 {
+  font-family: "Young Serif", serif;
+  font-weight: 500;
+}
+
+.preparation {
+  padding: 1rem 1.5rem;
+  background: #fff8fc;
+  border-radius: 8px;
+}
+
+.preparation h2 {
+  color: #7b284f;
+  font-size: 1rem;
+}
+
+.preparation li {
+  font-size: 0.8rem;
+}
+
+.preparation ul {
+  padding-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.preparation ul li {
+  color: #7d7374;
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+.recipe-section + .recipe-section {
+  border-top: 1px solid #e0d9d9;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.recipe-section ul {
+  margin-top: 0.5rem;
+  padding-left: 1.5rem;
+}
+
+.recipe-section ul li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+.recipe-section h2 {
+  color: #854632;
+  font-size: 1.5rem;
+}
+
+.recipe-section ol li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+.recipe-section ol li::marker {
+  color: #854632;
+  font-weight: bold;
+}
+
+.recipe-section ol {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+}
+
+.nutrition {
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.nutrition h2 {
+  color: #854632;
+  margin-bottom: 10px;
+}
+
+.nutrition table {
+  width: 100%;
+  font-family: "Outfit", sans-serif;
+}
+
+.nutrition tr td {
+  padding: 0.75rem 0.5rem;
+  color: #746b6c;
+  font-weight: bold;
+  border-bottom: 1px solid #e0d9d9;
+}
+
+.nutrition tr:last-child td {
+  border-bottom: none;
+}
+
+tr td:last-child {
+  text-align: center;
+  color: #7a3b2e;
+  font-weight: bold;
+}
+
+@media (max-width: 700px) {
+  .recipe-card {
+    width: 100%;
+  }
+}
